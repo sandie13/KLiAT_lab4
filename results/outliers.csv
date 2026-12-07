@@ -1,0 +1,747 @@
+method,cluster,index,distance,original_label,text
+TF-IDF,0,127,0.9966154908680404,sci.space,"Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!noc.near.net!uunet!bcstec!bronte!hsvaic!eder
+From: eder@hsvaic.boeing.com (Dani Eder)
+Newsgroups: sci.space
+Subject: Re: Guns for Space
+Keywords: Sopa Gun, Space Launcer
+Message-ID: <2024@hsvaic.boeing.com>
+Date: 5 Apr 93 17:35:23 GMT
+References: <stephens.733592474@ngis> <1pcpsb$qed@access.digex.com>
+Organization: Boeing AI Center, Huntsville, AL
+Lines: 72
+
+
+Okay, lets get the record straight on the Livermore gas gun.  
+The project manager is Dr. John Hunter, and he works for the
+Laser group at Livermore.  What, you may ask, does gas guns
+have to do with lasers? Nothing, really, but the gun is physically
+located across the road from the Free Electron Laser building,
+and the FEL building has a heavily shielded control room (thick walls)
+from which the gun firings are controlled.  So I suspect that the
+office he works for is an administrative convenience.
+
+I visited Hunter at the beginning of Feb. and we toured the gun.
+At the time I was working on gas gun R&D at Boeing, where I work,
+but I am now doing other things (helping to save the space station),
+
+The gun uses a methane-air mixture, which is burned in a chamber
+about 200 ft long by 16 inch ID (i.e. it looks like a pipe).
+The chamber holds a 1 ton piston which is propelled at several
+hundred m/s down the chamber.  On the other side of the piston
+is hudrogen gas, initially at room temperature andsome tens
+of atmospheres.
+
+The piston compresses and heats the hydrogen ahead of it until
+a stainless steel burst diaphragm ruptures, at around 50,000 psi.
+The barrel of the gun is about 100 feet long and has a 4 inch
+bore.  It is mounted at right angles to the chamber (i.e. they
+intersect).  This was done so that in the future, the barrel
+could be raised and the gun fired into the air without having to
+move the larger and heavier chamber.  The projectile being used
+in testing is a 5 kg cylinder of Lexan plastic, 4 in in diameter
+and about 50 cm long.
+
+All of the acceleration comes from the expansion of the hydrogen
+gas from 50,000 psi downwards until the projectile leaves the
+barrel.  The barrel is evacuated, and the end is sealed with a
+sheet of plastic film (a little thicker than Saran wrap).  The
+plastic is blown off by the small amount of residual air trapped
+in the barrel ahead of the projectile.  
+
+The gun is fired into a bunker filled with sandbags and plastic
+water jugs.  In the early testing fragments of the plastic
+projectile were found.  At the higher speeds in later testing,
+the projectile vaporizes.
+
+The testing is into a bunker because the Livermore test range is
+about 3 miles across, and the projectile would go 100-200 km
+if fired for maximum range.  The intent is to move the whole gun
+to Vandenberg AFB after the testing is complete, where they can
+fire into the Pacific Ocean, and use the tracking radar at VAFB
+to follow the projectiles.
+
+The design goal of the gun is to throw a 5 kg projectile at 4
+km/s (half of orbital speed).  So far they have reached 2 km/s,
+and the gun is currently down for repairs, as on the last test
+they blew a seal and damaged some of the hardware (I think it
+had to do with the methane-air more detonating than burning, but
+I haven't had a chance to talk to Hunter directly on this).
+
+There are people waiting to test scramjet components in this
+gun by firing then out of the gun into the air (at Mach 12=
+4 km/s), since the most you can get in wind tunnels is Mach 8.
+
+This gun cost about 4 million to develop, and is basically
+a proof-of-concept for a bigger gun capable of firing useful-
+sized payloads into space.  This would require on the order of
+100 kg projectiles, which deliver on the order of 20 kg
+useful payload to orbit.
+
+Dani Eder
+
+-- 
+Dani Eder/Meridian Investment Company/(205)464-2697(w)/232-7467(h)/
+Rt.1, Box 188-2, Athens AL 35611/Location: 34deg 37' N 86deg 43' W +100m alt.
+"
+TF-IDF,0,7,0.9970071028022089,sci.space,"Newsgroups: sci.space
+Path: cantaloupe.srv.cs.cmu.edu!rochester!udel!bogus.sura.net!news-feed-1.peachnet.edu!gatech!swrinde!sdd.hp.com!ux1.cso.uiuc.edu!news.cso.uiuc.edu!uxa.cso.uiuc.edu!gfk39017
+From: gfk39017@uxa.cso.uiuc.edu (George F. Krumins)
+Subject: Re: space news from Feb 15 AW&ST
+Date: Fri, 23 Apr 1993 20:16:24 GMT
+Message-ID: <C5yDnC.GwB@news.cso.uiuc.edu>
+References: <C5ros0.uy@zoo.toronto.edu> <1993Apr23.155313.4220@dazixco.ingr.com>
+Sender: usenet@news.cso.uiuc.edu (Net Noise owner)
+Organization: University of Illinois at Urbana
+Lines: 23
+
+jbreed@doink.b23b.ingr.com (James B. Reed) writes:
+
+>In article <C5ros0.uy@zoo.toronto.edu>, henry@zoo.toronto.edu (Henry Spencer) writes:
+>|> [Pluto's] atmosphere will start to freeze out around 2010, and after about
+>|> 2005 increasing areas of both Pluto and Charon will be in permanent
+>|> shadow that will make imaging and geochemical mapping impossible.
+
+It's my understanding that the freezing will start to occur because of the
+growing distance of Pluto and Charon from the Sun, due to it's
+elliptical orbit. It is not due to shadowing effects. 
+
+>Where does the shadow come from?  There's nothing close enough to block
+>sunlight from hitting them.  I wouldn't expect there to be anything block
+>our view of them either.  What am I missing?
+
+Pluto can shadow Charon, and vice-versa.
+
+George Krumins
+-- 
+--------------------------------------------------------------------------------
+|  George Krumins                                                              |
+|  gfk39017@uxa.cso.uiuc.edu                                                   |
+|  Pufferfish Observatory                                                      |
+"
+TF-IDF,0,84,0.9982588556945795,sci.space,"Newsgroups: sci.space
+Path: cantaloupe.srv.cs.cmu.edu!rochester!dietz
+From: dietz@cs.rochester.edu (Paul Dietz)
+Subject: Re: nuclear waste
+Message-ID: <1993Apr6.172224.2057@cs.rochester.edu>
+Organization: University of Rochester
+References: <1pe8i8INNfoq@gap.caltech.edu> <1pp6reINNonl@phantom.gatech.edu> <844@rins.ryukoku.ac.jp>
+Date: Tue, 6 Apr 1993 17:22:24 GMT
+
+In article <844@rins.ryukoku.ac.jp> will@rins.ryukoku.ac.jp (William Reiken) writes:
+
+>	Ok, so how about the creation of oil producing bacteria?  I figure
+> that if you can make them to eat it up then you can make them to shit it.
+> Any comments?
+
+They exist.  Even photosynthetic varieties.  Not economical at this
+time, though.
+
+	Paul F. Dietz
+	dietz@cs.rochester.edu
+"
+TF-IDF,0,75,0.9989485323819894,alt.atheism,"Newsgroups: alt.atheism
+Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!noc.near.net!howland.reston.ans.net!zaphod.mps.ohio-state.edu!cs.utexas.edu!wotan.compaq.com!twisto.eng.hou.compaq.com!twisto!edm
+From: edm@twisto.compaq.com (Ed McCreary)
+Subject: Re: Genocide is Caused by Theism : Evidence?
+In-Reply-To: bobbe@vice's message of 25 Apr 93 23: 26:20 GMT
+Message-ID: <EDM.93Apr26090743@gocart.twisto.compaq.com>
+Sender: news@twisto.eng.hou.compaq.com (Netnews Account)
+Organization: Compaq Computer Corp
+References: <16BB710AC0.I3150101@dbstu1.rz.tu-bs.de> <C60A0s.DvI@mailer.cc.fsu.edu>
+	<C60FMr.C3E@rice.edu> <2590@tekgen.bv.tek.com>
+Date: Mon, 26 Apr 1993 14:07:43 GMT
+Lines: 11
+
+>>>>> On 25 Apr 93 23:26:20 GMT, bobbe@vice (Robert Beauchaine;6086;59-323;LP=A;YAyG) said:
+
+...execellent examples of Luther's insane rantings deleted...
+
+Gee, I'm *sooooo* surprised that they don't teach this part of his
+ideology in high schools today.
+
+--
+Ed McCreary                                               ,__o
+edm@twisto.compaq.com                                   _-\_<, 
+""If it were not for laughter, there would be no Tao.""  (*)/'(*)
+"
+TF-IDF,0,141,1.000400201092527,sci.space,"Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!fs7.ece.cmu.edu!europa.eng.gtefsd.com!gatech!udel!wupost!zaphod.mps.ohio-state.edu!swrinde!network.ucsd.edu!news.service.uci.edu!ucivax!ucla-cs!ucla-se!hougen.seas.ucla.edu!dchien
+From: dchien@hougen.seas.ucla.edu (David H. Chien)
+Newsgroups: sci.space
+Subject: Orbit data - help needed
+Message-ID: <9863@lee.SEAS.UCLA.EDU>
+Date: 5 Apr 93 19:05:46 GMT
+Sender: news@SEAS.UCLA.EDU
+Organization: SEASnet, University of California, Los Angeles
+Lines: 43
+
+I have the ""osculating elements at perigee"" of an orbit, which I need
+to convert to something useful, preferably distance from the earth
+in evenly spaced time intervals. A GSM coordinate system is preferable,
+but I convert from other systems. C, pascal, or fortran code, or
+if you can point me to a book or something that'd be great.
+
+here's the first few lines of the file.
+
+0  ()
+1  (2X, A3, 7X, A30)
+2  (2X, I5, 2X, A3, 2X, E24.18)
+3  (4X, A3, 7X, E24.18)
+1  SMA       SEMI-MAJOR AXIS
+1  ECC       ECCENTRICITY
+1  INC       INCLINATION
+1  OMG       RA OF ASCENDING NODE
+1  POM       ARGUMENT OF PERICENTRE
+1  TRA       TRUE ANOMALY
+1  HAP       APOCENTRE HEIGHT
+1  HPE       PERICENTRE HEIGHT
+2      3  BEG  0.167290000000000000E+05
+3    SMA       0.829159999999995925E+05
+3    ECC       0.692307999999998591E+00
+3    INC       0.899999999999999858E+02
+3    OMG       0.184369999999999994E+03
+3    POM       0.336549999999999955E+03
+3    TRA       0.359999999999999943E+03
+3    HAP       0.133941270127999174E+06
+3    HPE       0.191344498719999910E+05
+2      1  REF  0.167317532658774153E+05
+3    SMA       0.829125167527418671E+05
+3    ECC       0.691472268118590319E+00
+3    INC       0.899596754214342091E+02
+3    OMG       0.184377521828175002E+03
+3    POM       0.336683788851850579E+03
+3    TRA       0.153847166458030088E-05
+3    HAP       0.133866082767180880E+06
+3    HPE       0.192026707383028306E+05
+
+Thanks in advance,
+
+larry kepko
+lkepko@igpp.ucla.edu
+"
+TF-IDF,0,172,1.001229228929493,alt.atheism,"Newsgroups: alt.atheism
+Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!bb3.andrew.cmu.edu!news.sei.cmu.edu!cis.ohio-state.edu!zaphod.mps.ohio-state.edu!darwin.sura.net!udel!news.intercon.com!psinntp!wrldlnk!usenet
+From: ""Robert Knowles"" <p00261@psilink.com>
+Subject: Re: KORESH IS GOD!
+In-Reply-To: <930416.141520.7h1.rusnews.w165w@mantis.co.uk>
+Message-ID: <2944079995.1.p00261@psilink.com>
+Sender: usenet@worldlink.com
+Nntp-Posting-Host: 127.0.0.1
+Organization: Kupajava, East of Krakatoa
+Date: Fri, 16 Apr 1993 23:02:26 GMT
+X-Mailer: PSILink-DOS (3.3)
+Lines: 15
+
+>DATE:   Fri, 16 Apr 1993 14:15:20 +0100
+>FROM:   mathew <mathew@mantis.co.uk>
+>
+>The latest news seems to be that Koresh will give himself up once he's
+>finished writing a sequel to the Bible.
+>
+>mathew
+
+Writing the Seven Seals or something along those lines.  He's already
+written the first of the Seven which was around 30 pages or so and has
+handed it over to an assistant for PROOFREADING!.  I would expect any
+decent messiah to have a built-in spellchecker.  Maybe Koresh 2.0 will
+come with one.
+
+
+"
+TF-IDF,1,89,0.9989536269948863,sci.space,"Xref: cantaloupe.srv.cs.cmu.edu sci.environment:30710 misc.consumers:69202 misc.invest:42601 sci.astro:36002 talk.environment:12198 talk.politics.space:2846 sci.space:62428 rec.backcountry:32239 misc.rural:6305 misc.headlines:42240
+Path: cantaloupe.srv.cs.cmu.edu!rochester!udel!gatech!ncar!noao!arizona!richard
+From: richard@cs.arizona.edu (Richard J Shank)
+Newsgroups: sci.environment,misc.consumers,misc.invest,sci.astro,talk.environment,talk.politics.space,sci.space,rec.backcountry,misc.rural,misc.headlines
+Subject: Re: Space Marketing would be wonderfull.
+Message-ID: <39931@optima.cs.arizona.edu>
+Date: 16 May 93 17:38:27 GMT
+Sender: news@cs.arizona.edu
+Followup-To: sci.environment
+Organization: U of Arizona CS Dept, Tucson
+Lines: 6
+
+
+I can see it now emblazened across the evening sky --
+
+		THIS SPACE FOR RENT
+
+
+"
+TF-IDF,1,98,1.0000690854360212,alt.atheism,"Xref: cantaloupe.srv.cs.cmu.edu rec.scouting:5486 soc.motss:142996 alt.atheism:54234
+Newsgroups: rec.scouting,soc.motss,alt.atheism
+Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!bb3.andrew.cmu.edu!news.sei.cmu.edu!cis.ohio-state.edu!magnus.acs.ohio-state.edu!zaphod.mps.ohio-state.edu!malgudi.oar.net!caen!destroyer!vela.acs.oakland.edu!cs.uiuc.edu!kadie
+From: kadie@cs.uiuc.edu (Carl M Kadie)
+Subject: [UPI] ""Mother files complaint over Boy Scouts""
+Message-ID: <C5wu7L.FuE@cs.uiuc.edu>
+Keywords: children, special interest, gambling, human interest, 	children's education, education
+Organization: University of Illinois, Dept. of Comp. Sci., Urbana, IL
+References: <wi-scoutsU3AL905ac@clarinet.com> <scoutsU3AL1130ae@clarinet.com>
+Date: Fri, 23 Apr 1993 00:18:57 GMT
+Lines: 18
+
+[By default, followups to 3 newsgroups.]
+
+A short excerpt:
+
+>	BROOKFIELD, Wis. (UPI) -- A mother has filed a complaint with the
+>Elmbrook School Board alleging her son's elementary school and its
+>Parent-Teacher Organization show discrimination by supporting the Boy
+>Scouts.
+>	Gisele Klemp said Wednesday the PTO's sponsorship of a Boy Scout
+>troop and Cub Scout pack that meet at Hillside Elementary School in
+>surbarban Milwaukee is discrimination because the Boy Scouts ban
+>homosexuals.
+[...]
+>	PTO President Gail Pludeman disputed the charges of discrimination
+>and said she believes the Boy Scouts are beneficial.
+-- 
+Carl Kadie -- I do not represent any organization; this is just me.
+ = kadie@cs.uiuc.edu =
+"
+TF-IDF,1,148,1.0002096323131076,alt.atheism,"Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!noc.near.net!howland.reston.ans.net!agate!dog.ee.lbl.gov!network.ucsd.edu!ucsbcsl!mcl!timmbake
+From: timmbake@mcl.ucsb.edu (Bake Timmons)
+Newsgroups: alt.atheism
+Subject: Re: Amusing atheists and agnostics
+Message-ID: <timmbake.735285604@mcl>
+Date: 20 Apr 93 06:00:04 GMT
+Sender: news@ucsbcsl.ucsb.edu
+Lines: 32
+
+
+Maddi Hausmann chirps:
+
+>timmbake@mcl.ucsb.edu (Bake Timmons) writes: >
+
+>>First of all, you seem to be a reasonable guy.  Why not try to be more >honest
+>>and include my sentence afterwards that
+
+>Honest, it just ended like that, I swear!
+
+That's nice.
+
+>Hmmmm...I recognize the warning signs...alternating polite and
+>rude...coming into newsgroup with huge chip on shoulder...calls
+>people names and then makes nice...whirrr...click...whirrr
+
+You forgot the third equality...whirrr...click...whirrr...see below...
+
+>Whirr click whirr...Frank O'Dwyer might also be contained
+>in that shell...pop stack to determine...whirr...click..whirr
+
+>""Killfile"" Keith Allen Schneider = Frank ""Closet Theist"" O'Dwyer = ...
+
+= Maddi ""The Mad Sound-O-Geek"" Hausmann
+
+...whirrr...click...whirrr
+
+--
+Bake Timmons, III
+
+-- ""...there's nothing higher, stronger, more wholesome and more useful in life
+than some good memory..."" -- Alyosha in Brothers Karamazov (Dostoevsky)
+"
+TF-IDF,1,46,1.0003750711263024,alt.atheism,"Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!husc-news.harvard.edu!hsdndev!wupost!uunet!psinntp!wrldlnk!usenet
+Newsgroups: alt.atheism
+Subject: Re: Gospel Dating
+Message-ID: <2943129589.0.p00261@psilink.com>
+From: p00261@psilink.com (Robert Knowles)
+Date: 5 Apr 93 23:01:15 GMT
+Sender: usenet@worldlink.com
+Organization: Kupajava, East of Krakatoa
+In-Reply-To: <1993Apr5.163050.13308@wam.umd.edu>
+Nntp-Posting-Host: 127.0.0.1
+X-Mailer: PSILink-DOS (3.3)
+Lines: 22
+
+>DATE:   Mon, 5 Apr 1993 16:30:50 GMT
+>FROM:   Stilgar <west@next02cville.wam.umd.edu>
+>
+>In article <kmr4.1422.733983061@po.CWRU.edu> kmr4@po.CWRU.edu (Keith M.  
+>Ryan) writes:
+>> In article <1993Apr5.025924.11361@wam.umd.edu>  
+>west@next02cville.wam.umd.edu (Stilgar) writes:
+>> 
+>> >THE ILLIAD IS THE UNDISPUTED WORD OF GOD(tm)    *prove me wrong*
+>> 
+>> 	I dispute it.
+>> 
+>> 	Ergo: by counter-example: you are proven wrong.
+>
+>	I dispute your counter-example
+>
+>	Ergo: by counter-counter-example: you are wrong and
+>	I am right so nanny-nanny-boo-boo TBBBBBBBTTTTTTHHHHH
+>			8^p
+>
+
+This looks like a serious case of temporary Islam. 
+"
+TF-IDF,1,96,1.007299444628324,sci.space,"Newsgroups: sci.space
+Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!STK1203@VAX003.STOCKTON.EDU
+From: STK1203@VAX003.STOCKTON.EDU
+Subject: Internet resources
+Message-ID: <C69Bt8.99p.1@cs.cmu.edu>
+X-Added: Forwarded by Space Digest
+Sender: news+@cs.cmu.edu
+Organization: [via International Space University]
+Original-Sender: isu@VACATION.VENARI.CS.CMU.EDU
+Distribution: sci
+Date: Thu, 29 Apr 1993 18:06:19 GMT
+Approved: bboard-news_gateway
+Lines: 4
+
+exit
+
+
+
+"
+Word2Vec,0,129,0.6950674057006836,sci.space,"Newsgroups: sci.space
+Path: cantaloupe.srv.cs.cmu.edu!rochester!udel!darwin.sura.net!howland.reston.ans.net!ux1.cso.uiuc.edu!sdd.hp.com!col.hp.com!csn!nugget.rmNUG.ORG!nugget.rmNUG.ORG!rlove
+From: raptor!rlove (Robert B. Love )
+Subject: Re: ASTRONAUTS---WHAT DOES WEIGHTLESSNESS FEEL
+Message-ID: <1993May16.173610.1138@nugget.rmNUG.ORG>
+Sender: rlove@nugget.rmNUG.ORG
+Organization: Rocky Mountain NeXT Users' Group
+References: <1so442$3qm@access.digex.net>
+Date: Sun, 16 May 1993 17:36:10 GMT
+Lines: 10
+
+In article <1so442$3qm@access.digex.net> prb@access.digex.net (Pat)  
+writes:
+> >Adaptation Trainer (PAT).  Dr. Harm here at MSC (oops, I mean JSC)
+> 
+> 
+> Now is that an aptly named person or what?
+When I went thru all the spinning chair tests at JSC the PhD in charge 
+was Milt Reshke but the technician who strapped me in and, on occasion,
+inserted the ""probe"" (needle) was named Bev Bloodworth.
+
+"
+Word2Vec,0,89,0.7357602119445801,sci.space,"Xref: cantaloupe.srv.cs.cmu.edu sci.environment:30710 misc.consumers:69202 misc.invest:42601 sci.astro:36002 talk.environment:12198 talk.politics.space:2846 sci.space:62428 rec.backcountry:32239 misc.rural:6305 misc.headlines:42240
+Path: cantaloupe.srv.cs.cmu.edu!rochester!udel!gatech!ncar!noao!arizona!richard
+From: richard@cs.arizona.edu (Richard J Shank)
+Newsgroups: sci.environment,misc.consumers,misc.invest,sci.astro,talk.environment,talk.politics.space,sci.space,rec.backcountry,misc.rural,misc.headlines
+Subject: Re: Space Marketing would be wonderfull.
+Message-ID: <39931@optima.cs.arizona.edu>
+Date: 16 May 93 17:38:27 GMT
+Sender: news@cs.arizona.edu
+Followup-To: sci.environment
+Organization: U of Arizona CS Dept, Tucson
+Lines: 6
+
+
+I can see it now emblazened across the evening sky --
+
+		THIS SPACE FOR RENT
+
+
+"
+Word2Vec,0,96,0.7883567214012146,sci.space,"Newsgroups: sci.space
+Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!STK1203@VAX003.STOCKTON.EDU
+From: STK1203@VAX003.STOCKTON.EDU
+Subject: Internet resources
+Message-ID: <C69Bt8.99p.1@cs.cmu.edu>
+X-Added: Forwarded by Space Digest
+Sender: news+@cs.cmu.edu
+Organization: [via International Space University]
+Original-Sender: isu@VACATION.VENARI.CS.CMU.EDU
+Distribution: sci
+Date: Thu, 29 Apr 1993 18:06:19 GMT
+Approved: bboard-news_gateway
+Lines: 4
+
+exit
+
+
+
+"
+Word2Vec,0,46,0.7983188629150391,alt.atheism,"Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!husc-news.harvard.edu!hsdndev!wupost!uunet!psinntp!wrldlnk!usenet
+Newsgroups: alt.atheism
+Subject: Re: Gospel Dating
+Message-ID: <2943129589.0.p00261@psilink.com>
+From: p00261@psilink.com (Robert Knowles)
+Date: 5 Apr 93 23:01:15 GMT
+Sender: usenet@worldlink.com
+Organization: Kupajava, East of Krakatoa
+In-Reply-To: <1993Apr5.163050.13308@wam.umd.edu>
+Nntp-Posting-Host: 127.0.0.1
+X-Mailer: PSILink-DOS (3.3)
+Lines: 22
+
+>DATE:   Mon, 5 Apr 1993 16:30:50 GMT
+>FROM:   Stilgar <west@next02cville.wam.umd.edu>
+>
+>In article <kmr4.1422.733983061@po.CWRU.edu> kmr4@po.CWRU.edu (Keith M.  
+>Ryan) writes:
+>> In article <1993Apr5.025924.11361@wam.umd.edu>  
+>west@next02cville.wam.umd.edu (Stilgar) writes:
+>> 
+>> >THE ILLIAD IS THE UNDISPUTED WORD OF GOD(tm)    *prove me wrong*
+>> 
+>> 	I dispute it.
+>> 
+>> 	Ergo: by counter-example: you are proven wrong.
+>
+>	I dispute your counter-example
+>
+>	Ergo: by counter-counter-example: you are wrong and
+>	I am right so nanny-nanny-boo-boo TBBBBBBBTTTTTTHHHHH
+>			8^p
+>
+
+This looks like a serious case of temporary Islam. 
+"
+Word2Vec,1,173,0.6494385004043579,alt.atheism,"Xref: cantaloupe.srv.cs.cmu.edu talk.abortion:121027 alt.atheism:53659 talk.religion.misc:84000 sci.physics:51827
+Newsgroups: talk.abortion,alt.atheism,talk.religion.misc,sci.physics
+Path: cantaloupe.srv.cs.cmu.edu!rochester!udel!gatech!howland.reston.ans.net!darwin.sura.net!jhunix.hcf.jhu.edu!mozart.med.jhu.edu!news.cs.jhu.edu!jyusenkyou!arromdee
+From: arromdee@jyusenkyou.cs.jhu.edu (Ken Arromdee)
+Subject: Re: After 2000 years, can we say that Christian Morality is
+Message-ID: <C5yu0n.JKD@blaze.cs.jhu.edu>
+Sender: news@blaze.cs.jhu.edu (Usenet news system)
+Organization: Johns Hopkins University CS Dept.
+References: <1qgouk$rln@horus.ap.mchp.sni.de> <930423.103637.3O4.rusnews.w165w@mantis.co.uk> <C5y93B.708@blaze.cs.jhu.edu> <30192@ursa.bear.com>
+Date: Sat, 24 Apr 1993 02:09:58 GMT
+Lines: 29
+
+In article <30192@ursa.bear.com> halat@pooh.bears (Jim Halat) writes:
+>>>> > There's no objective physics; Einstein and Bohr have told us that.
+>>>> Speaking as one who knows relativity and quantum mechanics, I say: 
+>>>> Bullshit.
+>>>Speaking as someone who also knows relativity and quantum mechanics, I say:
+>>>Go ahead, punk, make my day.  My degree can beat up your degree.
+>>Simple.  Take out some physics books, and start looking for statements which
+>>say that there is no objective physics.  I doubt you will find any.  You might
+>>find statements that there is no objective length, or no objective location,
+>>but no objective _physics_?  (Consider, for instance, that speed-of-light-in-
+>>vacuum is invariant.  This sounds an awful lot like an objective
+>>speed-of-light-in-vacuum.)
+>Or, you can try not confuse a construct with the constructor.  If you take
+>a look at Quantum Mechanics, many objective observations can be made
+>as well.  However, Physics is not objective.  Bohr said the randomness
+>of atomic motion is inherent in the motion itself.  Einstein said that 
+>nature is deterministic; it is our method of observation that inserts the
+>randomness.  They were talking about the exact same results.
+
+That some results are not ""objective"" means neither that all results are
+non-objective, nor that ""physics"" is non-objective.
+--
+""On the first day after Christmas my truelove served to me...  Leftover Turkey!
+On the second day after Christmas my truelove served to me...  Turkey Casserole
+    that she made from Leftover Turkey.
+[days 3-4 deleted] ...  Flaming Turkey Wings! ...
+   -- Pizza Hut commercial (and M*tlu/A*gic bait)
+
+Ken Arromdee (arromdee@jyusenkyou.cs.jhu.edu)
+"
+Word2Vec,1,30,0.6505230665206909,alt.atheism,"Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!fs7.ece.cmu.edu!europa.eng.gtefsd.com!paladin.american.edu!howland.reston.ans.net!ux1.cso.uiuc.edu!news.cs.indiana.edu!arizona.edu!skyblu.ccit.arizona.edu!lippard
+Newsgroups: alt.atheism
+Subject: Re: A visit from the Jehovah's Witnesses
+Message-ID: <5APR199322072549@skyblu.ccit.arizona.edu>
+From: lippard@skyblu.ccit.arizona.edu (James J. Lippard)
+Date: 5 Apr 1993 22:07 MST  
+References: <bskendigC4KD1z.CDC@netcom.com> <1p8v1aINN9e9@matt.ksu.ksu.edu> <chrisb.734064380@bAARNie>
+Distribution: world,local
+Organization: University of Arizona
+Nntp-Posting-Host: skyblu.ccit.arizona.edu
+News-Software: VAX/VMS VNEWS 1.41    
+Lines: 27
+
+In article <chrisb.734064380@bAARNie>, chrisb@tafe.sa.edu.au (Chris BELL) writes...
+>jbrown@batman.bmd.trw.com writes:
+> 
+>>My syllogism is of the form:
+>>A is B.
+>>C is A.
+>>Therefore C is B.
+> 
+>>This is a logically valid construction.
+> 
+>>Your syllogism, however, is of the form:
+>>A is B.
+>>C is B.
+>>Therefore C is A.
+> 
+>>Therefore yours is a logically invalid construction, 
+>>and your comments don't apply.
+
+If all of those are ""is""'s of identity, both syllogisms are valid.
+If, however, B is a predicate, then the second syllogism is invalid.
+(The first syllogism, as you have pointed out, is valid--whether B
+is a predicate or designates an individual.)
+
+Jim Lippard              Lippard@CCIT.ARIZONA.EDU
+Dept. of Philosophy      Lippard@ARIZVMS.BITNET
+University of Arizona
+Tucson, AZ 85721
+"
+Word2Vec,1,180,0.651472270488739,sci.space,"Xref: cantaloupe.srv.cs.cmu.edu sci.space:61271 sci.astro:35062
+Newsgroups: sci.space,sci.astro
+Path: cantaloupe.srv.cs.cmu.edu!magnesium.club.cc.cmu.edu!news.sei.cmu.edu!cis.ohio-state.edu!zaphod.mps.ohio-state.edu!darwin.sura.net!rouge!srl03.cacs.usl.edu!pgf
+From: pgf@srl03.cacs.usl.edu (Phil G. Fraering)
+Subject: Re: Gamma Ray Bursters. Where are they? 
+Message-ID: <pgf.735882735@srl03.cacs.usl.edu>
+Sender: anon@usl.edu (Anonymous NNTP Posting)
+Organization: Univ. of Southwestern Louisiana
+References: <1radsr$att@access.digex.net> <1993Apr24.221344.1@vax1.mankato.msus.edu>
+Date: Tue, 27 Apr 1993 03:52:15 GMT
+Lines: 34
+
+belgarath@vax1.mankato.msus.edu writes:
+
+>catalog.  These tests all  show, that the bursts have an isotropic
+>distribution(evenly spread out in a radial direction), and they show signs of
+>homogeneity, i.e. they do not clump in any one direction.  So, unless we are
+>sampling the area inside the disk of the galaxy, we are sampling the UNIVERSE.
+>Not cool, if you want to figure out what the hell caused these things.  Now, I
+>suppose you are saying, ""Well, we stil only may be sampling from inside the
+>disk.""  Well, not necessarily.  Remember, we have what is more or less an
+>interplanetary network of burst detectors with a baseline that goes waaaay out
+>to beyond Pluto(pioneer 11), so we should be able, with all of our detectors de
+>tect some sort of difference in angle from satellite to satellite.  Here's an 
+>analogy:  You see a plane overhead.  You measure the angle of the plane from
+>the origin of your arbitrary coordinate system.  One of your friends a mile
+>away sees the same plane, and measures the angle from the zero point of his
+>arbitrary system, which is the same as yours.  The two angles are different,
+>and you should be able to triangulate the position of your burst, and maybe
+>find a source.  To my knowledge, no one has been able to do this.  
+
+Uh, no. These burst detectors are just that, burst detectors.
+They have no angular resolution.
+
+Now a network of burst detectors could have angular resolution,
+but we do not have a decent set of different networks at the distances
+neccesary from each other to determine if they're happening in the oort
+cloud or not.
+
+We have one network, and trying to make two networks out of it
+degrades what angular resolution we have.
+--
+Phil Fraering         |""Seems like every day we find out all sorts of stuff.
+pgf@srl02.cacs.usl.edu|Like how the ancient Mayans had televison."" Repo Man
+
+
+"
+Word2Vec,1,55,0.6518027782440186,alt.atheism,"Xref: cantaloupe.srv.cs.cmu.edu alt.atheism:53061 talk.religion.misc:83533 talk.origins:40866
+Newsgroups: alt.atheism,talk.religion.misc,talk.origins
+Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!noc.near.net!howland.reston.ans.net!wupost!sdd.hp.com!ux1.cso.uiuc.edu!news.cso.uiuc.edu!alexia!cobb
+From: cobb@alexia.lis.uiuc.edu (Mike Cobb)
+Subject: Re: After 2000 years, can we say that Christian Morality is
+Date: Mon, 19 Apr 1993 04:38:03 GMT
+Message-ID: <C5prJF.5D5@news.cso.uiuc.edu>
+References: <4fm9iYO00iV303voYt@andrew.cmu.edu> 
+Sender: usenet@news.cso.uiuc.edu (Net Noise owner)
+Organization: University of Illinois at Urbana
+Lines: 13
+
+Very true (length of time for discussions on creationism vs evolutionism). 
+Atheists and Christians have been debating since ?? and still debate with 
+unabated passion 8-).
+
+MAC
+--
+****************************************************************
+                                                    Michael A. Cobb
+ ""...and I won't raise taxes on the middle     University of Illinois
+    class to pay for my programs.""                 Champaign-Urbana
+          -Bill Clinton 3rd Debate             cobb@alexia.lis.uiuc.edu
+                                              
+With new taxes and spending cuts we'll still have 310 billion dollar deficits.
+"
+Word2Vec,1,148,0.6665138006210327,alt.atheism,"Path: cantaloupe.srv.cs.cmu.edu!das-news.harvard.edu!noc.near.net!howland.reston.ans.net!agate!dog.ee.lbl.gov!network.ucsd.edu!ucsbcsl!mcl!timmbake
+From: timmbake@mcl.ucsb.edu (Bake Timmons)
+Newsgroups: alt.atheism
+Subject: Re: Amusing atheists and agnostics
+Message-ID: <timmbake.735285604@mcl>
+Date: 20 Apr 93 06:00:04 GMT
+Sender: news@ucsbcsl.ucsb.edu
+Lines: 32
+
+
+Maddi Hausmann chirps:
+
+>timmbake@mcl.ucsb.edu (Bake Timmons) writes: >
+
+>>First of all, you seem to be a reasonable guy.  Why not try to be more >honest
+>>and include my sentence afterwards that
+
+>Honest, it just ended like that, I swear!
+
+That's nice.
+
+>Hmmmm...I recognize the warning signs...alternating polite and
+>rude...coming into newsgroup with huge chip on shoulder...calls
+>people names and then makes nice...whirrr...click...whirrr
+
+You forgot the third equality...whirrr...click...whirrr...see below...
+
+>Whirr click whirr...Frank O'Dwyer might also be contained
+>in that shell...pop stack to determine...whirr...click..whirr
+
+>""Killfile"" Keith Allen Schneider = Frank ""Closet Theist"" O'Dwyer = ...
+
+= Maddi ""The Mad Sound-O-Geek"" Hausmann
+
+...whirrr...click...whirrr
+
+--
+Bake Timmons, III
+
+-- ""...there's nothing higher, stronger, more wholesome and more useful in life
+than some good memory..."" -- Alyosha in Brothers Karamazov (Dostoevsky)
+"
+Word2Vec,1,157,0.6722619533538818,sci.space,"Xref: cantaloupe.srv.cs.cmu.edu alt.sci.planetary:1195 sci.space:60962 sci.astro:34781
+Path: cantaloupe.srv.cs.cmu.edu!crabapple.srv.cs.cmu.edu!bb3.andrew.cmu.edu!news.sei.cmu.edu!cis.ohio-state.edu!zaphod.mps.ohio-state.edu!usc!elroy.jpl.nasa.gov!kelvin.jpl.nasa.gov!baalke
+From: baalke@kelvin.jpl.nasa.gov (Ron Baalke)
+Newsgroups: alt.sci.planetary,sci.space,sci.astro
+Subject: Re: Keeping Spacecraft on after Funding Cuts.
+Date: 20 Apr 1993 21:04 UT
+Organization: Jet Propulsion Laboratory
+Lines: 15
+Distribution: world
+Message-ID: <20APR199321040621@kelvin.jpl.nasa.gov>
+References: <1993Apr20.204335.157595@zeus.calpoly.edu>
+NNTP-Posting-Host: kelvin.jpl.nasa.gov
+News-Software: VAX/VMS VNEWS 1.41    
+
+In article <1993Apr20.204335.157595@zeus.calpoly.edu>, jgreen@trumpet.calpoly.edu (James Thomas Green) writes...
+>Why do spacecraft have to be shut off after funding cuts.  For
+>example, Why couldn't Magellan just be told to go into a ""safe""
+>mode and stay bobbing about Venus in a low-power-use mode and if
+>maybe in a few years if funding gets restored after the economy
+>gets better (hopefully), it could be turned on again.  
+
+It can be, but the problem is a political one, not a technical one. 
+     ___    _____     ___
+    /_ /|  /____/ \  /_ /|     Ron Baalke         | baalke@kelvin.jpl.nasa.gov
+    | | | |  __ \ /| | | |     Jet Propulsion Lab |
+ ___| | | | |__) |/  | | |__   M/S 525-3684 Telos | The aweto from New Zealand
+/___| | | |  ___/    | |/__ /| Pasadena, CA 91109 | is part caterpillar and
+|_____|/  |_|/       |_____|/                     | part vegetable.
+
+"
+Word2Vec,1,183,0.7064923644065857,sci.space,"Xref: cantaloupe.srv.cs.cmu.edu sci.astro:35138 sci.space:61344
+Path: cantaloupe.srv.cs.cmu.edu!magnesium.club.cc.cmu.edu!news.sei.cmu.edu!fs7.ece.cmu.edu!europa.eng.gtefsd.com!emory!ogicse!netnews.nwnet.net!news.u.washington.edu!news.u.washington.edu!ethanb
+From: ethanb@ptolemy.astro.washington.edu (Ethan Bradford)
+Newsgroups: sci.astro,sci.space
+Subject: Re: Gamma Ray Bursters. WHere are they.
+Message-ID: <ETHANB.93Apr28231620@ptolemy.astro.washington.edu>
+Date: 29 Apr 93 07:16:20 GMT
+Article-I.D.: ptolemy.ETHANB.93Apr28231620
+References: <1radsr$att@access.digex.net> <1rbl0eINNip4@gap.caltech.edu>
+	<1993Apr27.132255.12653@tpl68k0.tplrd.tpl.oz.au>
+	<STEINLY.93Apr27121443@topaz.ucsc.edu>
+	<1rni6k$erv@wampyr.cc.uow.edu.au>
+Organization: U. of Washington
+Lines: 8
+NNTP-Posting-Host: ptolemy.astro.washington.edu
+To: u9263012@wampyr.cc.uow.edu.au (Walker Andrew John)
+In-reply-to: u9263012@wampyr.cc.uow.edu.au's message of 29 Apr 1993 13:31:32 +1000
+
+u9263012@wampyr.cc.uow.edu.au (Walker Andrew John) writes:
+	   Also,if they did come from the Oort cloud we would expect to
+   see the same from other stars Oort Clouds.
+
+That's a very good point.  Perhaps none of the nearby stars have Oort
+clouds?  Alpha-centauri is a multiple-star system; you wouldn't expect
+an Oort cloud in it.  What's the nearest single-star that is likely to
+have a planetary system?
+"

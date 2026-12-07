@@ -1,0 +1,24 @@
+# Виртуальное окружение Python
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Настройки PyCharm
+.idea/
+
+# Переменные окружения
+.env
+
+# Временные файлы и логи
+*.tmp
+*.log
+
+# Системные файлы
+Thumbs.db
+.DS_Store

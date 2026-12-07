@@ -1,0 +1,34 @@
+Документов после очистки: 200
+
+========== TF-IDF ==========
+silhouette: 0.0053
+CH: 2.0338
+ARI: 0.2991
+AMI: 0.2373
+Кластер 0: 115 документов; слова: edu, write, com, articl, moral, god, don, think, keith, claim
+  Потенциальных выбросов: 6
+Кластер 1: 85 документов; слова: space, launch, edu, shuttl, henri, nasa, mission, toronto, orbit, pat
+  Потенциальных выбросов: 5
+Сопоставление с исходными темами:
+ label  alt.atheism  sci.space
+row_0                        
+0               85         30
+1               15         70
+
+========== Word2Vec ==========
+silhouette: 0.1150
+CH: 24.4785
+ARI: 0.2776
+AMI: 0.2460
+Кластер 0: 71 документов; слова: space, launch, shuttl, mission, orbit, nasa, softwar, scienc, use, like
+  Потенциальных выбросов: 4
+Кластер 1: 129 документов; слова: edu, write, com, articl, god, just, moral, henri, say, don
+  Потенциальных выбросов: 7
+Сопоставление с исходными темами:
+ label  alt.atheism  sci.space
+row_0                        
+0                9         62
+1               91         38
+
+Лучший метод по ARI: TF-IDF
+Результаты сохранены в results.
